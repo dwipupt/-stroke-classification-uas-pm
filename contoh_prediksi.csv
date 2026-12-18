@@ -1,0 +1,4 @@
+Kategori,gender,age,hypertension,heart_disease,ever_married,work_type,Residence_type,avg_glucose_level,bmi,smoking_status,Aktual,Prediksi,P(stroke)
+Benar: stroke terdeteksi (TP),Female,76.0,0,0,Yes,Private,Urban,207.28,34.9,Unknown,1,1,0.942
+Salah: stroke terlewat (FN),Female,79.0,0,1,Yes,Private,Rural,127.29,27.7,never smoked,1,0,0.0
+Salah: alarm palsu (FP),Female,53.0,0,0,Yes,Govt_job,Rural,64.4,31.0,smokes,0,1,0.893

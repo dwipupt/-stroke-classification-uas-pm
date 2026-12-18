@@ -1,0 +1,4 @@
+Model,Accuracy,Precision,Recall,F1,ROC-AUC,PR-AUC
+Baseline (selalu tidak stroke),0.9511,0.0,0.0,0.0,0.5,0.0489
+Logistic Regression,0.7397,0.1351,0.8,0.2312,0.8394,0.2594
+Decision Tree (utama),0.8053,0.1435,0.6,0.2317,0.7138,0.1355

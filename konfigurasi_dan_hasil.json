@@ -1,0 +1,47 @@
+{
+  "seed": 42,
+  "test_size": 0.2,
+  "target": "stroke",
+  "dt_best_params": {
+    "clf__class_weight": "balanced",
+    "clf__criterion": "gini",
+    "clf__max_depth": null,
+    "clf__min_samples_leaf": 10
+  },
+  "lr_best_params": {
+    "clf__C": 10,
+    "clf__class_weight": "balanced"
+  },
+  "dt_cv_f1_train": 0.2099,
+  "n_train": 4087,
+  "n_test": 1022,
+  "metrics_test": [
+    {
+      "Model": "Baseline (selalu tidak stroke)",
+      "Accuracy": 0.9511,
+      "Precision": 0.0,
+      "Recall": 0.0,
+      "F1": 0.0,
+      "ROC-AUC": 0.5,
+      "PR-AUC": 0.0489
+    },
+    {
+      "Model": "Logistic Regression",
+      "Accuracy": 0.7397,
+      "Precision": 0.1351,
+      "Recall": 0.8,
+      "F1": 0.2312,
+      "ROC-AUC": 0.8394,
+      "PR-AUC": 0.2594
+    },
+    {
+      "Model": "Decision Tree (utama)",
+      "Accuracy": 0.8053,
+      "Precision": 0.1435,
+      "Recall": 0.6,
+      "F1": 0.2317,
+      "ROC-AUC": 0.7138,
+      "PR-AUC": 0.1355
+    }
+  ]
+}
